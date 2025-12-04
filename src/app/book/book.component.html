@@ -1,0 +1,14 @@
+
+<form action="">
+    <label for="title">Title: </label>
+    <input type="text" [(ngModel)]="newtitle" name="newtitle">
+    <br>
+    <label for="author">Author: </label>
+    <input type="text" [(ngModel)]="newauthor" name="newauthor">
+    <button (click)="addBook()">Add Book</button>
+</form>
+
+<div *ngFor="let book of books; let i = index">
+    <h3>{{ book.title }} by {{ book.author }}</h3>
+    <button (click)="deleteBook(book)">Delete Book</button>
+</div>
